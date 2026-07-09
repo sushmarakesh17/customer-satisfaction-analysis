@@ -1,0 +1,16 @@
+Customer_ID,CSAT,NSAT,Complaint_Type,Escalated,Resolution_Days
+101,5,9,Billing,No,1
+102,3,6,Technical,Yes,5
+103,4,8,Delivery,No,2
+104,2,4,Technical,Yes,6
+105,5,10,Billing,No,1
+106,1,2,Service,Yes,8
+107,3,5,Delivery,No,4
+108,4,8,Service,No,2
+109,2,3,Technical,Yes,7
+110,5,9,Billing,No,1
+111,4,8,Delivery,No,2
+112,3,6,Service,Yes,5
+113,2,4,Technical,Yes,6
+114,5,10,Billing,No,1
+115,4,9,Delivery,No,2
