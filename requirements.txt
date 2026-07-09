@@ -1,0 +1,30 @@
+# Customer Satisfaction Analysis
+
+## Objective
+
+Analyze customer satisfaction data to identify:
+
+- Complaint patterns
+- Escalation reasons
+- Average CSAT
+- Average NSAT
+- Resolution time
+- Business improvement opportunities
+
+## Tools Used
+
+- Python
+- Pandas
+- Matplotlib
+- Excel
+
+## Outputs
+
+- Complaint Analysis Chart
+- Satisfaction Distribution
+- Escalation Pie Chart
+- Business Insights
+
+## Run
+
+python analysis.py
